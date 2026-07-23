@@ -1,0 +1,8 @@
+PyMuPDF
+pdfplumber
+Pillow
+opencv-python
+numpy
+pandas
+tqdm
+python-dotenv
