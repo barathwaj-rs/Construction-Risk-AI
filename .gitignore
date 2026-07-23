@@ -1,0 +1,37 @@
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Models
+models/
+*.pt
+*.pth
+*.onnx
+
+# Reports
+reports/
+
+# OCR Cache
+*.hocr
