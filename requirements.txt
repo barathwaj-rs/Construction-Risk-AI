@@ -6,3 +6,4 @@ numpy
 pandas
 tqdm
 python-dotenv
+pytesseract>=0.3.10
